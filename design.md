@@ -1,0 +1,1 @@
+## here is the design document for the project. It outlines the architecture, components, and design decisions made during the development process. The document serves as a reference for developers and stakeholders to understand the system's structure and functionality.
